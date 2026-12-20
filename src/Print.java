@@ -36,9 +36,9 @@ void main() {
 
     // Now, change pi to equal 3.142857 (a slightly incorrect approximation of pi
     // equal to 22 divided by 7). Then, print the value of `pi` again.
-    double piw = 3.14157;
+    pi = 3.14157;
 
-    System.out.println(piw);
+    System.out.println(pi);
 
 
     // Create a variable `degrees` of type `double` and assign it a value of
